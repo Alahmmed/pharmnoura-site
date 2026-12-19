@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmnoura | Pharmacy compliance and credentialing for Illinois pharmacies</title>
+<meta name="description" content="Pharmnoura is a pharmacy compliance firm that specializes in credentialing pharmacies in Illinois. Credentialing, audit readiness, clinical program setup, and training for pharmacists and pharmacy technicians.">
+<meta name="theme-color" content="#1190CB">
+<link rel="canonical" href="https://pharmnoura.com/consulting/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pharmnoura.com/consulting/">
+<meta property="og:title" content="Pharmnoura | Pharmacy Compliance Services">
+<meta property="og:description" content="Pharmacy compliance and credentialing for Illinois pharmacies.">
+<meta property="og:image" content="https://pharmnoura.com/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../img/icon-180.png">
+<link rel="stylesheet" href="../font.css">
+<style>
+  :root{
+    --blue:#1190CB;
+    --blue-deep:#0B6D9C;
+    --blue-ink:#08405C;
+    --tint:#E9F5FC;
+    --ink:#1F2A37;
+    --muted:#4B5A66;
+    --paper:#FFFFFF;
+    --line:#D6E4EE;
+    --side:clamp(1.25rem,5vw,5rem);
+    --max:1240px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-family:"Figtree",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--paper);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Figtree",system-ui,sans-serif;line-height:1.08;color:var(--ink);text-wrap:balance}
+  h1,h2{font-weight:815;letter-spacing:-0.01em}
+  h3{font-weight:700}
+  p,li{text-wrap:pretty}
+  a{color:var(--blue-deep)}
+  ul{padding-left:1.1em}
+  li{margin:8px 0}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--side)}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--blue-deep);padding:10px 14px;z-index:100}
+  .skip:focus{left:12px;top:12px}
+  :focus-visible{outline:3px solid var(--blue-ink);outline-offset:3px}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:10px;font-weight:650;text-decoration:none;font-size:17px;line-height:1.25;text-align:center;border:2px solid transparent;transition:background-color .18s ease,color .18s ease,transform .09s ease}
+  .btn:active{transform:scale(.985)}
+  .btn-blue{background:var(--blue-deep);color:#fff}
+  .btn-blue:hover{background:var(--blue-ink)}
+  .btn-white{background:#fff;color:var(--blue-ink)}
+  .btn-white:hover{background:var(--tint)}
+  .btn-outline{background:transparent;color:var(--blue-deep);border-color:currentColor}
+  .btn-outline:hover{background:var(--tint)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
+  header.scrolled{border-bottom-color:var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--side);max-width:var(--max);margin:0 auto}
+  .nav img{height:44px;width:auto;display:block}
+  .nav .btn{min-height:46px;padding:10px 20px;font-size:16px}
+
+  /* Opening */
+  .hero{padding:clamp(48px,9vw,120px) 0 clamp(56px,8vw,104px)}
+  .hero .grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(150px,20vw,270px);gap:clamp(24px,4vw,64px);align-items:end}
+  .hero .eyebrow{font-size:18px;font-weight:650;color:var(--blue-deep);margin-bottom:22px}
+  .hero h1{font-size:clamp(2.2rem,5.6vw,4.9rem);line-height:1.02;max-width:15em}
+  .hero h1 .second{display:block;padding-inline-start:clamp(0px,9vw,140px);color:var(--blue-deep)}
+  .hero .mark{width:100%;height:auto;display:block;color:var(--blue)}
+  .hero .lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(32px,4.5vw,56px);align-items:start}
+  .hero .lede{font-size:clamp(18px,1.45vw,21px);max-width:36em;color:var(--muted)}
+  .cta-col{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .link-plain{color:var(--blue-deep);font-weight:650;text-decoration:underline;text-underline-offset:5px;padding:10px 2px;display:inline-block}
+  .hero .micro{font-size:16px;color:var(--muted)}
+
+  /* At a glance */
+  .proof{background:var(--tint);padding:clamp(36px,5vw,56px) 0}
+  .proof h2{font-size:18px;font-weight:700;color:var(--blue-ink);margin-bottom:20px;letter-spacing:0}
+  .proof ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,44px)}
+  .proof li{margin:0;font-size:clamp(18px,1.6vw,22px);font-weight:600;line-height:1.3;color:var(--ink)}
+
+  section.band{padding:clamp(64px,9vw,128px) 0}
+  .sec-head{max-width:48em;margin-bottom:clamp(32px,5vw,60px)}
+  .sec-head h2{font-size:clamp(2rem,3.9vw,3.4rem);margin-bottom:14px}
+  .sec-head p{color:var(--muted);font-size:clamp(18px,1.4vw,20px);max-width:34em}
+
+  /* Services as rows, not boxes */
+  .service{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,72px);padding:clamp(32px,4vw,52px) 0;border-top:1px solid var(--line)}
+  .service:last-of-type{border-bottom:1px solid var(--line)}
+  .service .icon{width:44px;height:44px;color:var(--blue);margin-bottom:16px}
+  .service h3{font-size:clamp(1.55rem,2.3vw,2.1rem);margin-bottom:12px}
+  .service .outcome{font-weight:600;color:var(--blue-deep);font-size:clamp(18px,1.4vw,20px);max-width:24em;margin-bottom:22px}
+  .service ul{margin-bottom:6px}
+  .service .sub{font-size:17px;color:var(--muted);margin:10px 0}
+  .also{max-width:52em;margin:clamp(32px,4vw,48px) 0 0;font-size:18px}
+  .also p{margin:8px 0}
+
+  /* How it works: steps on a line */
+  .how{background:var(--blue-ink);color:#fff}
+  .how h2{color:#fff}
+  .steps-wrap{position:relative}
+  .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,44px);list-style:none;padding:0}
+  .steps-wrap .track{position:absolute;left:0;right:0;top:26px;height:3px;background:rgba(255,255,255,.22);border-radius:3px;overflow:hidden}
+  .steps-wrap .track i{display:block;height:100%;width:100%;background:#7FD0F5;transform-origin:left center}
+  .step{position:relative;margin:0}
+  .step .num{width:54px;height:54px;border-radius:50%;background:#fff;color:var(--blue-ink);font-weight:815;font-size:22px;display:flex;align-items:center;justify-content:center;margin-bottom:22px;position:relative}
+  .step h3{font-size:clamp(1.4rem,2vw,1.75rem);margin-bottom:10px;color:#fff}
+  .step p{color:#D7ECF7}
+  .steps-foot{margin-top:clamp(40px,5vw,64px);display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}
+  .steps-foot p{font-size:clamp(19px,1.6vw,22px);font-weight:600;max-width:26em}
+
+  /* Why */
+  .why .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start}
+  .why h2{font-size:clamp(2rem,3.6vw,3.2rem)}
+  .why ul{list-style:none;padding:0}
+  .why li{font-size:clamp(18px,1.45vw,20px);padding:16px 0;margin:0;border-top:1px solid var(--line)}
+  .why li:first-child{border-top:0;padding-top:4px}
+
+  /* Who */
+  .who-band{background:var(--tint)}
+  .who{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:start}
+  .who h2{font-size:clamp(2rem,3.6vw,3.2rem);margin-bottom:20px}
+  .team{background:#fff;border-radius:14px;padding:clamp(22px,3vw,34px)}
+  .team h3{font-size:20px;margin-bottom:8px;color:var(--blue-ink)}
+  .person{padding:16px 0;border-top:1px solid var(--line)}
+  .person:first-of-type{border-top:0}
+  .person strong{display:block;font-size:20px;margin-bottom:4px}
+  .person span{color:var(--muted);font-size:17px}
+
+  /* FAQ */
+  .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(28px,5vw,80px)}
+  .qa h3{font-size:clamp(1.25rem,1.7vw,1.5rem);margin-bottom:10px}
+  .qa p{color:var(--muted)}
+
+  /* Contact */
+  .contact{background:var(--blue-deep);color:#fff;padding:clamp(64px,9vw,120px) 0}
+  .contact .grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:end}
+  .contact h2{color:#fff;font-size:clamp(2.2rem,4.6vw,4rem);margin-bottom:22px;max-width:11em}
+  .contact p{font-size:clamp(18px,1.45vw,20px);margin-bottom:10px}
+  .contact a{color:#fff}
+  .contact .btn{margin-top:18px}
+  .contact .btn-white{color:var(--blue-ink)}
+  .contact address{font-style:normal;line-height:1.65;font-size:18px}
+  .contact img{width:min(300px,100%);height:auto;display:block;margin-bottom:22px}
+
+  footer{background:#0A2433;color:#CFE6F3;padding:32px 0;font-size:15px}
+  footer p{margin:6px 0}
+  footer .fine{color:#A9CBDD;font-size:14px;max-width:70em}
+
+  /* Word reveal helper (set by script only) */
+  .w{display:inline-block;white-space:pre}
+
+  @media(max-width:900px){
+    .hero .grid{grid-template-columns:minmax(0,1fr) 110px}
+    .hero .lower{grid-template-columns:1fr}
+    .proof ul{grid-template-columns:1fr 1fr}
+    .service,.why .grid,.who,.contact .grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+    .steps-wrap .track{display:none}
+    .faq{grid-template-columns:1fr}
+  }
+  @media(max-width:560px){
+    body{font-size:17px}
+    .hero .grid{grid-template-columns:1fr}
+    .hero .mark{display:none}
+    .hero h1 .second{padding-inline-start:0}
+    .proof ul{grid-template-columns:1fr;gap:14px}
+    .steps{grid-template-columns:1fr}
+    .cta-col,.cta-col .btn,.steps-foot .btn,.contact .btn{width:100%}
+    .nav img{height:36px}
+    .nav .btn{padding:10px 14px;font-size:15px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#services">Skip to the services</a>
+
+<header id="site-header">
+  <div class="nav">
+    <a href="#top" aria-label="Pharmnoura consulting home"><img src="../img/logo-600.png" srcset="../img/logo-600.png 600w, ../img/logo-1200.png 1200w" sizes="280px" alt="Pharmnoura" width="600" height="94"></a>
+    <a class="btn btn-blue" href="mailto:main@pharmnoura.com?subject=Pharmnoura%20service%20question&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0AWhat%20you%20need%20help%20with%20(audits%2C%20credentialing%2C%20clinical%20services%2C%20training)%3A%0A">Email us</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="eyebrow" data-reveal>Pharmacy Compliance Services</p>
+        <h1 data-words>Credentialing, audits, <span class="second">clinical programs and training for Illinois pharmacies.</span></h1>
+      </div>
+      <svg class="mark" viewBox="0 0 120 140" aria-hidden="true" data-reveal><path d="M8 8h104v62c0 34-24 56-52 64C32 126 8 104 8 70z" fill="currentColor"/><path d="M34 70l18 18 34-36" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="lower">
+      <p class="lede" data-reveal>Pharmnoura is a pharmacy compliance firm. We specialize in credentialing pharmacies and pharmacists in Illinois. We train pharmacists and pharmacy technicians on compliance and accreditation. We set up the same programs in your store. Pick the service you need below.</p>
+      <div class="cta-col" data-reveal>
+        <a class="btn btn-blue" href="mailto:main@pharmnoura.com?subject=Pharmnoura%20service%20question&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0AWhat%20you%20need%20help%20with%20(audits%2C%20credentialing%2C%20clinical%20services%2C%20training)%3A%0A">Email us about a service</a>
+        <a class="link-plain" href="#services">See the four services</a>
+        <p class="micro">Or email us directly at <a href="mailto:main@pharmnoura.com">main@pharmnoura.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-labelledby="proof-h">
+  <div class="wrap">
+    <h2 id="proof-h">At a glance</h2>
+    <ul data-stagger>
+      <li>Illinois corporation formed in 2017.</li>
+      <li>Pharmacist owned.</li>
+      <li>We train pharmacists and pharmacy technicians.</li>
+      <li>Clinical services from vaccines to HIV PrEP (HIV prevention medicine).</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="services" aria-labelledby="services-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="services-h" data-words>Pick the service you need.</h2>
+      <p data-reveal>Tell us which service fits your pharmacy. We will scope the work with you.</p>
+    </div>
+
+    <article class="service" data-reveal>
+      <div>
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="32" height="28" rx="3"/><circle cx="19" cy="22" r="4"/><path d="M12 33c1.5-4 4-6 7-6s5.5 2 7 6"/><path d="M28 19h8M28 25h8"/></svg>
+        <h3>Pharmacist credentialing</h3>
+        <p class="outcome">Help your pharmacists get licensed, certified and enrolled with payers.</p>
+        <a class="btn btn-outline" href="mailto:main@pharmnoura.com?subject=Pharmnoura%3A%20Pharmacist%20credentialing&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0A">Ask about credentialing</a>
+      </div>
+      <ul>
+        <li>License tracking with IDFPR (the Illinois licensing agency) and NPI numbers (national provider numbers).</li>
+        <li>Certifications for immunization, contraception, test-and-treat and BLS (basic life support).</li>
+        <li>Certifications for HIV PrEP and PEP (prevention medicine taken before or after exposure).</li>
+        <li>Enrollment paperwork for Illinois Medicaid through IMPACT (the state's provider enrollment system).</li>
+        <li>Enrollment with HealthChoice Illinois plans (Medicaid managed care plans), CAQH (the shared credentialing database), commercial plans and Medicare.</li>
+      </ul>
+    </article>
+
+    <article class="service" data-reveal>
+      <div>
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M18 8h12v5H18z"/><path d="M17 27l5 5 9-10"/></svg>
+        <h3>Audit readiness</h3>
+        <p class="outcome">Find gaps in your charts and claims before a payer does.</p>
+        <a class="btn btn-outline" href="mailto:main@pharmnoura.com?subject=Pharmnoura%3A%20Audit%20readiness&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0A">Ask about audits</a>
+      </div>
+      <ul>
+        <li>A baseline review of your workflows, documentation and billing.</li>
+        <li>Quarterly chart and claims audits.</li>
+        <li>A written list of fixes and a progress report for the owner.</li>
+      </ul>
+    </article>
+
+    <article class="service" data-reveal>
+      <div>
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 6h10v8l7 20a6 6 0 01-6 8H18a6 6 0 01-6-8l7-20z"/><path d="M15 30h18"/></svg>
+        <h3>Clinical program setup</h3>
+        <p class="outcome">Set up clinical services with the policies and billing in place.</p>
+        <a class="btn btn-outline" href="mailto:main@pharmnoura.com?subject=Pharmnoura%3A%20Clinical%20program%20setup&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0A">Ask about program setup</a>
+      </div>
+      <div>
+        <ul>
+          <li>Standing orders and collaborative practice agreements with physicians.</li>
+          <li>A policies and procedures manual, plus a step-by-step procedure for each service.</li>
+          <li>Billing setup for medical and pharmacy claims, Medicaid, commercial plans and Medicare.</li>
+        </ul>
+        <p class="sub">Services covered: vaccines, hormonal contraception, HIV PrEP and PEP, naloxone.</p>
+        <p class="sub">Test-and-treat covered: flu, COVID-19, strep, RSV (a common lung virus) and head lice.</p>
+      </div>
+    </article>
+
+    <article class="service" data-reveal>
+      <div>
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="5"/><circle cx="32" cy="16" r="5"/><path d="M6 38c1-7 5-11 10-11s9 4 10 11"/><path d="M22 38c1-7 5-11 10-11s9 4 10 11"/></svg>
+        <h3>Pharmacist and pharmacy technician training</h3>
+        <p class="outcome">Training for pharmacists, pharmacy technicians and support staff, with a record for each.</p>
+        <a class="btn btn-outline" href="mailto:main@pharmnoura.com?subject=Pharmnoura%3A%20Staff%20training&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0A">Ask about training</a>
+      </div>
+      <ul>
+        <li>On-site sessions, shadowing and online modules for pharmacists, technicians, front-end and billing staff.</li>
+        <li>A competency checklist and a training record for each employee.</li>
+        <li>Train-the-trainer handoff so your team runs it after we leave.</li>
+      </ul>
+    </article>
+
+    <div class="also" data-reveal>
+      <p><strong>Also available:</strong> clinical pharmacist placement, diabetes program accreditation support, and technology setup.</p>
+      <p>Diabetes accreditation covers DSMES (diabetes self-management education and support) and the Diabetes Prevention Program of the CDC (the federal disease control agency).</p>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="how-h" data-words>Four steps. Then your team runs it.</h2>
+    </div>
+    <div class="steps-wrap" id="steps">
+    <span class="track" aria-hidden="true"><i></i></span>
+    <ol class="steps">
+      <li class="step"><div class="num">1</div><h3>Start</h3><p>We review your workflows, documentation and billing. You get a written baseline.</p></li>
+      <li class="step"><div class="num">2</div><h3>Build</h3><p>We prepare licensing and credentialing applications, write the policies and set up billing.</p></li>
+      <li class="step"><div class="num">3</div><h3>Run</h3><p>Services go live. We train your team and audit charts and claims every quarter.</p></li>
+      <li class="step"><div class="num">4</div><h3>Hand off</h3><p>Your team gets the final manual, the procedure library and train-the-trainer sessions.</p></li>
+    </ol>
+    </div>
+    <div class="steps-foot" data-reveal>
+      <p>Most full programs run about 12 months, with quarterly audits.</p>
+      <a class="btn btn-white" href="mailto:main@pharmnoura.com?subject=Pharmnoura%20service%20question&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0AWhat%20you%20need%20help%20with%20(audits%2C%20credentialing%2C%20clinical%20services%2C%20training)%3A%0A">Email us about a service</a>
+    </div>
+  </div>
+</section>
+
+<section class="band why" id="why" aria-labelledby="why-h">
+  <div class="wrap grid">
+    <h2 id="why-h" data-words>Illinois now lets pharmacists bill for some clinical services.</h2>
+    <ul data-stagger>
+      <li>Illinois authorizes pharmacists to provide a range of clinical services, such as contraception, HIV PrEP and PEP, vaccines and test-and-treat, subject to standing orders, collaborative practice agreements and training requirements.</li>
+      <li>Whether those services are paid depends on Medicaid (subject to CMS approval and provider enrollment) and on payer network participation and negotiated rates.</li>
+      <li>Coverage and payment rules differ by payer and change over time.</li>
+      <li>Payment depends on correct credentialing and documentation.</li>
+      <li>Payers make the final enrollment and payment decisions.</li>
+      <li>We help you check which rules apply to your pharmacy before you start.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band who-band" id="who" aria-labelledby="who-h">
+  <div class="wrap who">
+    <div data-reveal>
+      <h2 id="who-h">Who we are.</h2>
+      <ul>
+        <li>Pharmnoura, Inc. is an Illinois pharmacy compliance firm, formed in 2017.</li>
+        <li>We specialize in credentialing pharmacies and pharmacists in Illinois.</li>
+        <li>Pharmacist owned.</li>
+        <li>Our policies and checklists are based on Illinois law and payer rules.</li>
+        <li>Sources include the Illinois Pharmacy Practice Act, the Illinois Insurance Code, HFS (the Illinois Medicaid agency) notices, CMS (the federal Medicare agency) guidance and CDC guidance.</li>
+      </ul>
+    </div>
+    <div class="team" data-reveal>
+      <h3>Team</h3>
+      <div class="person"><strong>Noura Alahmed, PharmD</strong><span>Doctor of pharmacy. President and owner. Illinois licensed pharmacist.</span></div>
+      <div class="person"><strong>Mohammed Alahmed, RPh</strong><span>Registered pharmacist. Program Director. Leads training design, payer credentialing and billing workflows.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="faq-h" data-words>Questions owners ask first.</h2>
+    </div>
+    <div class="faq" data-stagger>
+      <div class="qa"><h3>Do you guarantee payer enrollment or payment?</h3><p>No. We prepare and file complete applications and work the denials. Payers make the final decision.</p></div>
+      <div class="qa"><h3>How long does a program take?</h3><p>Most full programs run about 12 months, with quarterly audits. Each engagement is scoped in writing before work starts.</p></div>
+      <div class="qa"><h3>Do you place clinical pharmacists in stores?</h3><p>Yes, as a separate engagement. The terms, including who employs the pharmacist, are set in writing before work starts.</p></div>
+      <div class="qa"><h3>Where do you work?</h3><p>Illinois pharmacies. Our office is in Chicago.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="contact-h" data-words>Tell us which service you need.</h2>
+      <p>Email <a href="mailto:main@pharmnoura.com">main@pharmnoura.com</a> or call <a href="tel:+17087891200">708-789-1200</a>.</p>
+      <p>Include your pharmacy name, your city and the service you want.</p>
+      <p>We will reply.</p>
+      <a class="btn btn-white" href="mailto:main@pharmnoura.com?subject=Pharmnoura%20service%20question&amp;body=Pharmacy%20name%3A%0ACity%3A%0ABest%20phone%3A%0AWhat%20you%20need%20help%20with%20(audits%2C%20credentialing%2C%20clinical%20services%2C%20training)%3A%0A">Email us about a service</a>
+    </div>
+    <div data-reveal>
+      <img src="../img/logo-white-600.png" srcset="../img/logo-white-600.png 600w, ../img/logo-white-1200.png 1200w" sizes="300px" alt="Pharmnoura. Pharmacy Compliance Services." width="600" height="123">
+      <address>
+        Pharmnoura, Inc.<br>
+        505 N. Lake Shore Drive, Suite 211<br>
+        Chicago, IL 60611<br>
+        Phone <a href="tel:+17087891200">708-789-1200</a><br>
+        Fax 708-789-1300
+      </address>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Pharmnoura, Inc. is an Illinois corporation. Pharmacy Compliance Services.</p>
+    <p>Copyright 2026 Pharmnoura, Inc. <a href="../" style="color:#fff">PHARMOURA pharmacy</a></p>
+    <p class="fine">Pharmnoura, Inc. operates a licensed Illinois community pharmacy (d/b/a PHARMOURA) and provides compliance consulting services. Consulting engagements do not include legal advice. Payer enrollment and payment are decided by each payer. Pharmnoura does not guarantee enrollment, audit results or reimbursement. Information on this site is general and may change.</p>
+  </div>
+</footer>
+
+<script src="../vendor/gsap.min.js" defer></script>
+<script src="../vendor/ScrollTrigger.min.js" defer></script>
+<script defer>
+window.addEventListener('DOMContentLoaded', function () {
+  var header = document.getElementById('site-header');
+  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  if (!window.gsap || !window.ScrollTrigger) return; // page stays fully visible without motion
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Wrap whole words only. Never split letters: Arabic letters must stay joined.
+  function wrapWords(el) {
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    var nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var parts = node.textContent.split(/(\s+)/);
+      var frag = document.createDocumentFragment();
+      parts.forEach(function (p) {
+        if (!p) return;
+        if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+        var s = document.createElement('span'); s.className = 'w'; s.textContent = p; frag.appendChild(s);
+      });
+      node.parentNode.replaceChild(frag, node);
+    });
+    return el.querySelectorAll('.w');
+  }
+
+  var mm = gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)', function () {
+    document.querySelectorAll('[data-words]').forEach(function (h) {
+      var words = wrapWords(h);
+      gsap.from(words, { yPercent: 40, autoAlpha: 0, duration: 0.7, ease: 'power3.out', stagger: 0.045,
+        scrollTrigger: { trigger: h, start: 'top 88%', once: true } });
+    });
+    gsap.utils.toArray('[data-reveal]').forEach(function (el) {
+      gsap.from(el, { y: 24, autoAlpha: 0, duration: 0.7, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+    });
+    gsap.utils.toArray('[data-stagger]').forEach(function (list) {
+      gsap.from(list.children, { y: 18, autoAlpha: 0, duration: 0.6, ease: 'power2.out', stagger: 0.08,
+        scrollTrigger: { trigger: list, start: 'top 88%', once: true } });
+    });
+    var steps = document.getElementById('steps');
+    var tl = gsap.timeline({ scrollTrigger: { trigger: steps, start: 'top 80%', once: true } });
+    tl.from(steps.querySelector('.track i'), { scaleX: 0, duration: 1.2, ease: 'power2.inOut' }, 0)
+      .from(steps.querySelectorAll('.step'), { y: 22, autoAlpha: 0, duration: 0.6, ease: 'power2.out', stagger: 0.22 }, 0.1);
+  });
+});
+</script>
+</body>
+</html>
